@@ -1,0 +1,1171 @@
+{
+  "run" : 2,
+  "fields" : {
+    "receipt_date" : {
+      "correct" : 10,
+      "wrong" : 0,
+      "missing" : 0,
+      "extra" : 0,
+      "absent" : 0,
+      "accuracy" : "1.000"
+    },
+    "reporter_type" : {
+      "correct" : 10,
+      "wrong" : 0,
+      "missing" : 0,
+      "extra" : 0,
+      "absent" : 0,
+      "accuracy" : "1.000"
+    },
+    "patient_age" : {
+      "correct" : 8,
+      "wrong" : 1,
+      "missing" : 0,
+      "extra" : 0,
+      "absent" : 1,
+      "accuracy" : "0.889"
+    },
+    "events.term" : {
+      "correct" : 19,
+      "wrong" : 0,
+      "missing" : 0,
+      "extra" : 0,
+      "absent" : 0,
+      "accuracy" : "1.000"
+    },
+    "events.serious" : {
+      "correct" : 17,
+      "wrong" : 0,
+      "missing" : 2,
+      "extra" : 0,
+      "absent" : 0,
+      "accuracy" : "0.895"
+    },
+    "events.onset_date" : {
+      "correct" : 17,
+      "wrong" : 2,
+      "missing" : 0,
+      "extra" : 0,
+      "absent" : 0,
+      "accuracy" : "0.895"
+    }
+  },
+  "pooled" : {
+    "correct" : 81,
+    "wrong" : 3,
+    "missing" : 2,
+    "extra" : 0,
+    "absent" : 1,
+    "accuracy" : "0.942"
+  },
+  "high_confidence_errors" : [ {
+    "report" : "doc-05",
+    "field" : "events.onset_date",
+    "expected" : "2026-02-03",
+    "actual" : "2026-03-02"
+  }, {
+    "report" : "doc-08",
+    "field" : "events.onset_date",
+    "expected" : "2026-06-05",
+    "actual" : "2026-05-06"
+  }, {
+    "report" : "doc-09",
+    "field" : "patient_age",
+    "expected" : 0,
+    "actual" : 8
+  } ],
+  "reports" : [ {
+    "report" : "doc-01",
+    "expected" : {
+      "document" : "doc-01.txt",
+      "receipt_date" : "2026-03-14",
+      "reporter_type" : 1,
+      "patient_age" : 54,
+      "events" : [ {
+        "term" : "Severe headache",
+        "serious" : false,
+        "onset_date" : "2026-03-10"
+      }, {
+        "term" : "Blurred vision",
+        "serious" : false,
+        "onset_date" : "2026-03-11"
+      } ]
+    },
+    "prediction" : {
+      "fields" : {
+        "receipt_date" : {
+          "value" : "2026-03-14",
+          "confidence" : "High"
+        },
+        "reporter_type" : {
+          "value" : 1,
+          "label" : "Physician",
+          "confidence" : "High"
+        },
+        "patient_age" : {
+          "value" : 54,
+          "confidence" : "High"
+        },
+        "events" : [ {
+          "term" : {
+            "value" : "Severe headache",
+            "confidence" : "High"
+          },
+          "serious" : {
+            "value" : false,
+            "confidence" : "High"
+          },
+          "onset_date" : {
+            "value" : "2026-03-10",
+            "confidence" : "High"
+          }
+        }, {
+          "term" : {
+            "value" : "Blurred vision",
+            "confidence" : "High"
+          },
+          "serious" : {
+            "value" : false,
+            "confidence" : "High"
+          },
+          "onset_date" : {
+            "value" : "2026-03-11",
+            "confidence" : "High"
+          }
+        } ]
+      }
+    },
+    "counts" : {
+      "receipt_date" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "reporter_type" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "patient_age" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "events.term" : {
+        "correct" : 2,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "events.serious" : {
+        "correct" : 2,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "events.onset_date" : {
+        "correct" : 2,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      }
+    }
+  }, {
+    "report" : "doc-02",
+    "expected" : {
+      "document" : "doc-02.txt",
+      "receipt_date" : "2026-02-02",
+      "reporter_type" : 2,
+      "patient_age" : 67,
+      "events" : [ {
+        "term" : "Nausea",
+        "serious" : false,
+        "onset_date" : "2026-01-28"
+      }, {
+        "term" : "Dizziness",
+        "serious" : false,
+        "onset_date" : "2026-01-29"
+      } ]
+    },
+    "prediction" : {
+      "fields" : {
+        "receipt_date" : {
+          "value" : "2026-02-02",
+          "confidence" : "High"
+        },
+        "reporter_type" : {
+          "value" : 2,
+          "label" : "Pharmacist",
+          "confidence" : "High"
+        },
+        "patient_age" : {
+          "value" : 67,
+          "confidence" : "High"
+        },
+        "events" : [ {
+          "term" : {
+            "value" : "Nausea",
+            "confidence" : "High"
+          },
+          "serious" : {
+            "value" : false,
+            "confidence" : "High"
+          },
+          "onset_date" : {
+            "value" : "2026-01-28",
+            "confidence" : "High"
+          }
+        }, {
+          "term" : {
+            "value" : "Dizziness",
+            "confidence" : "High"
+          },
+          "serious" : {
+            "value" : false,
+            "confidence" : "High"
+          },
+          "onset_date" : {
+            "value" : "2026-01-29",
+            "confidence" : "High"
+          }
+        } ]
+      }
+    },
+    "counts" : {
+      "receipt_date" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "reporter_type" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "patient_age" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "events.term" : {
+        "correct" : 2,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "events.serious" : {
+        "correct" : 2,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "events.onset_date" : {
+        "correct" : 2,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      }
+    }
+  }, {
+    "report" : "doc-03",
+    "expected" : {
+      "document" : "doc-03.txt",
+      "receipt_date" : "2026-04-22",
+      "reporter_type" : 3,
+      "patient_age" : 71,
+      "events" : [ {
+        "term" : "Shortness of breath",
+        "serious" : true,
+        "onset_date" : "2026-04-18"
+      }, {
+        "term" : "Ankle swelling",
+        "serious" : false,
+        "onset_date" : "2026-04-15"
+      } ]
+    },
+    "prediction" : {
+      "fields" : {
+        "receipt_date" : {
+          "value" : "2026-04-22",
+          "confidence" : "High"
+        },
+        "reporter_type" : {
+          "value" : 3,
+          "label" : "Other Health Professional",
+          "confidence" : "Low"
+        },
+        "patient_age" : {
+          "value" : 71,
+          "confidence" : "High"
+        },
+        "events" : [ {
+          "term" : {
+            "value" : "Shortness of breath",
+            "confidence" : "High"
+          },
+          "serious" : {
+            "value" : null,
+            "confidence" : "Low"
+          },
+          "onset_date" : {
+            "value" : "2026-04-18",
+            "confidence" : "High"
+          }
+        }, {
+          "term" : {
+            "value" : "Ankle swelling",
+            "confidence" : "High"
+          },
+          "serious" : {
+            "value" : false,
+            "confidence" : "High"
+          },
+          "onset_date" : {
+            "value" : "2026-04-15",
+            "confidence" : "High"
+          }
+        } ]
+      }
+    },
+    "counts" : {
+      "receipt_date" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "reporter_type" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "patient_age" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "events.term" : {
+        "correct" : 2,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "events.serious" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 1,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "0.500"
+      },
+      "events.onset_date" : {
+        "correct" : 2,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      }
+    }
+  }, {
+    "report" : "doc-04",
+    "expected" : {
+      "document" : "doc-04.txt",
+      "receipt_date" : "2026-05-06",
+      "reporter_type" : 5,
+      "patient_age" : null,
+      "events" : [ {
+        "term" : "Itchy rash on both arms",
+        "serious" : false,
+        "onset_date" : "2026-05-02"
+      } ]
+    },
+    "prediction" : {
+      "fields" : {
+        "receipt_date" : {
+          "value" : "2026-05-06",
+          "confidence" : "High"
+        },
+        "reporter_type" : {
+          "value" : 5,
+          "label" : "Consumer",
+          "confidence" : "Low"
+        },
+        "patient_age" : {
+          "value" : null,
+          "confidence" : "Low"
+        },
+        "events" : [ {
+          "term" : {
+            "value" : "Itchy rash on both arms",
+            "confidence" : "High"
+          },
+          "serious" : {
+            "value" : false,
+            "confidence" : "High"
+          },
+          "onset_date" : {
+            "value" : "2026-05-02",
+            "confidence" : "High"
+          }
+        } ]
+      }
+    },
+    "counts" : {
+      "receipt_date" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "reporter_type" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "patient_age" : {
+        "correct" : 0,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 1,
+        "accuracy" : "N/A"
+      },
+      "events.term" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "events.serious" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "events.onset_date" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      }
+    }
+  }, {
+    "report" : "doc-05",
+    "expected" : {
+      "document" : "doc-05.txt",
+      "receipt_date" : "2026-03-18",
+      "reporter_type" : 1,
+      "patient_age" : 45,
+      "events" : [ {
+        "term" : "Hepatic enzyme increased",
+        "serious" : true,
+        "onset_date" : "2026-02-03"
+      }, {
+        "term" : "Fatigue",
+        "serious" : false,
+        "onset_date" : "2026-02-15"
+      } ]
+    },
+    "prediction" : {
+      "fields" : {
+        "receipt_date" : {
+          "value" : "2026-03-18",
+          "confidence" : "Low"
+        },
+        "reporter_type" : {
+          "value" : 1,
+          "label" : "Physician",
+          "confidence" : "High"
+        },
+        "patient_age" : {
+          "value" : 45,
+          "confidence" : "High"
+        },
+        "events" : [ {
+          "term" : {
+            "value" : "Fatigue",
+            "confidence" : "High"
+          },
+          "serious" : {
+            "value" : false,
+            "confidence" : "High"
+          },
+          "onset_date" : {
+            "value" : "2026-02-15",
+            "confidence" : "Low"
+          }
+        }, {
+          "term" : {
+            "value" : "Hepatic enzyme increased",
+            "confidence" : "High"
+          },
+          "serious" : {
+            "value" : true,
+            "confidence" : "High"
+          },
+          "onset_date" : {
+            "value" : "2026-03-02",
+            "confidence" : "High"
+          }
+        } ]
+      }
+    },
+    "counts" : {
+      "receipt_date" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "reporter_type" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "patient_age" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "events.term" : {
+        "correct" : 2,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "events.serious" : {
+        "correct" : 2,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "events.onset_date" : {
+        "correct" : 1,
+        "wrong" : 1,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "0.500"
+      }
+    }
+  }, {
+    "report" : "doc-06",
+    "expected" : {
+      "document" : "doc-06.txt",
+      "receipt_date" : "2026-06-01",
+      "reporter_type" : 4,
+      "patient_age" : 38,
+      "events" : [ {
+        "term" : "Severe allergic reaction (anaphylaxis)",
+        "serious" : true,
+        "onset_date" : "2026-01-20"
+      } ]
+    },
+    "prediction" : {
+      "fields" : {
+        "receipt_date" : {
+          "value" : "2026-06-01",
+          "confidence" : "High"
+        },
+        "reporter_type" : {
+          "value" : 4,
+          "label" : "Lawyer",
+          "confidence" : "High"
+        },
+        "patient_age" : {
+          "value" : 38,
+          "confidence" : "High"
+        },
+        "events" : [ {
+          "term" : {
+            "value" : "Severe allergic reaction (anaphylaxis)",
+            "confidence" : "High"
+          },
+          "serious" : {
+            "value" : true,
+            "confidence" : "High"
+          },
+          "onset_date" : {
+            "value" : "2026-01-20",
+            "confidence" : "High"
+          }
+        } ]
+      }
+    },
+    "counts" : {
+      "receipt_date" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "reporter_type" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "patient_age" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "events.term" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "events.serious" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "events.onset_date" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      }
+    }
+  }, {
+    "report" : "doc-07",
+    "expected" : {
+      "document" : "doc-07.txt",
+      "receipt_date" : "2026-04-15",
+      "reporter_type" : 1,
+      "patient_age" : 80,
+      "events" : [ {
+        "term" : "Fall with hip fracture",
+        "serious" : true,
+        "onset_date" : "2026-04-10"
+      }, {
+        "term" : "Confusion",
+        "serious" : false,
+        "onset_date" : "2026-04-09"
+      } ]
+    },
+    "prediction" : {
+      "fields" : {
+        "receipt_date" : {
+          "value" : "2026-04-15",
+          "confidence" : "High"
+        },
+        "reporter_type" : {
+          "value" : 1,
+          "label" : "Physician",
+          "confidence" : "Low"
+        },
+        "patient_age" : {
+          "value" : 80,
+          "confidence" : "High"
+        },
+        "events" : [ {
+          "term" : {
+            "value" : "Fall with hip fracture",
+            "confidence" : "High"
+          },
+          "serious" : {
+            "value" : null,
+            "confidence" : "Low"
+          },
+          "onset_date" : {
+            "value" : "2026-04-10",
+            "confidence" : "High"
+          }
+        }, {
+          "term" : {
+            "value" : "Confusion",
+            "confidence" : "High"
+          },
+          "serious" : {
+            "value" : false,
+            "confidence" : "High"
+          },
+          "onset_date" : {
+            "value" : "2026-04-09",
+            "confidence" : "High"
+          }
+        } ]
+      }
+    },
+    "counts" : {
+      "receipt_date" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "reporter_type" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "patient_age" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "events.term" : {
+        "correct" : 2,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "events.serious" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 1,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "0.500"
+      },
+      "events.onset_date" : {
+        "correct" : 2,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      }
+    }
+  }, {
+    "report" : "doc-08",
+    "expected" : {
+      "document" : "doc-08.txt",
+      "receipt_date" : "2026-06-25",
+      "reporter_type" : 2,
+      "patient_age" : 59,
+      "events" : [ {
+        "term" : "Muscle pain",
+        "serious" : false,
+        "onset_date" : "2026-06-05"
+      }, {
+        "term" : "Dark urine",
+        "serious" : true,
+        "onset_date" : "2026-06-20"
+      } ]
+    },
+    "prediction" : {
+      "fields" : {
+        "receipt_date" : {
+          "value" : "2026-06-25",
+          "confidence" : "Low"
+        },
+        "reporter_type" : {
+          "value" : 2,
+          "label" : "Pharmacist",
+          "confidence" : "High"
+        },
+        "patient_age" : {
+          "value" : 59,
+          "confidence" : "High"
+        },
+        "events" : [ {
+          "term" : {
+            "value" : "Dark urine",
+            "confidence" : "High"
+          },
+          "serious" : {
+            "value" : true,
+            "confidence" : "High"
+          },
+          "onset_date" : {
+            "value" : "2026-06-20",
+            "confidence" : "Low"
+          }
+        }, {
+          "term" : {
+            "value" : "Muscle pain",
+            "confidence" : "High"
+          },
+          "serious" : {
+            "value" : false,
+            "confidence" : "High"
+          },
+          "onset_date" : {
+            "value" : "2026-05-06",
+            "confidence" : "High"
+          }
+        } ]
+      }
+    },
+    "counts" : {
+      "receipt_date" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "reporter_type" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "patient_age" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "events.term" : {
+        "correct" : 2,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "events.serious" : {
+        "correct" : 2,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "events.onset_date" : {
+        "correct" : 1,
+        "wrong" : 1,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "0.500"
+      }
+    }
+  }, {
+    "report" : "doc-09",
+    "expected" : {
+      "document" : "doc-09.txt",
+      "receipt_date" : "2026-07-08",
+      "reporter_type" : 3,
+      "patient_age" : 0,
+      "events" : [ {
+        "term" : "High fever",
+        "serious" : false,
+        "onset_date" : "2026-07-01"
+      }, {
+        "term" : "Febrile convulsion",
+        "serious" : true,
+        "onset_date" : "2026-07-02"
+      } ]
+    },
+    "prediction" : {
+      "fields" : {
+        "receipt_date" : {
+          "value" : "2026-07-08",
+          "confidence" : "High"
+        },
+        "reporter_type" : {
+          "value" : 3,
+          "label" : "Other Health Professional",
+          "confidence" : "High"
+        },
+        "patient_age" : {
+          "value" : 8,
+          "confidence" : "High"
+        },
+        "events" : [ {
+          "term" : {
+            "value" : "Febrile convulsion",
+            "confidence" : "High"
+          },
+          "serious" : {
+            "value" : true,
+            "confidence" : "High"
+          },
+          "onset_date" : {
+            "value" : "2026-07-02",
+            "confidence" : "High"
+          }
+        }, {
+          "term" : {
+            "value" : "High fever",
+            "confidence" : "High"
+          },
+          "serious" : {
+            "value" : false,
+            "confidence" : "High"
+          },
+          "onset_date" : {
+            "value" : "2026-07-01",
+            "confidence" : "High"
+          }
+        } ]
+      }
+    },
+    "counts" : {
+      "receipt_date" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "reporter_type" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "patient_age" : {
+        "correct" : 0,
+        "wrong" : 1,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "0.000"
+      },
+      "events.term" : {
+        "correct" : 2,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "events.serious" : {
+        "correct" : 2,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "events.onset_date" : {
+        "correct" : 2,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      }
+    }
+  }, {
+    "report" : "doc-10",
+    "expected" : {
+      "document" : "doc-10.txt",
+      "receipt_date" : "2026-03-03",
+      "reporter_type" : 1,
+      "patient_age" : 62,
+      "events" : [ {
+        "term" : "Rash (maculopapular) on arms & legs",
+        "serious" : false,
+        "onset_date" : "2026-03-01"
+      }, {
+        "term" : "Fever",
+        "serious" : false,
+        "onset_date" : "2026-03-01"
+      }, {
+        "term" : "Low blood pressure",
+        "serious" : true,
+        "onset_date" : "2026-03-02"
+      } ]
+    },
+    "prediction" : {
+      "fields" : {
+        "receipt_date" : {
+          "value" : "2026-03-03",
+          "confidence" : "High"
+        },
+        "reporter_type" : {
+          "value" : 1,
+          "label" : "Physician",
+          "confidence" : "High"
+        },
+        "patient_age" : {
+          "value" : 62,
+          "confidence" : "High"
+        },
+        "events" : [ {
+          "term" : {
+            "value" : "Low blood pressure",
+            "confidence" : "High"
+          },
+          "serious" : {
+            "value" : true,
+            "confidence" : "High"
+          },
+          "onset_date" : {
+            "value" : "2026-03-02",
+            "confidence" : "High"
+          }
+        }, {
+          "term" : {
+            "value" : "Rash (maculopapular) on arms & legs",
+            "confidence" : "High"
+          },
+          "serious" : {
+            "value" : false,
+            "confidence" : "High"
+          },
+          "onset_date" : {
+            "value" : "2026-03-01",
+            "confidence" : "High"
+          }
+        }, {
+          "term" : {
+            "value" : "Fever",
+            "confidence" : "High"
+          },
+          "serious" : {
+            "value" : false,
+            "confidence" : "High"
+          },
+          "onset_date" : {
+            "value" : "2026-03-01",
+            "confidence" : "High"
+          }
+        } ]
+      }
+    },
+    "counts" : {
+      "receipt_date" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "reporter_type" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "patient_age" : {
+        "correct" : 1,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "events.term" : {
+        "correct" : 3,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "events.serious" : {
+        "correct" : 3,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      },
+      "events.onset_date" : {
+        "correct" : 3,
+        "wrong" : 0,
+        "missing" : 0,
+        "extra" : 0,
+        "absent" : 0,
+        "accuracy" : "1.000"
+      }
+    }
+  } ]
+}
