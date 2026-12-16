@@ -25,7 +25,7 @@ public class WorkflowTest {
     @BeforeMethod
     public void open() {
         ChromeOptions options = new ChromeOptions();
-        options.addArguments("--headless=new", "--window-size=1280,900", "--no-sandbox");
+        options.addArguments("--window-size=1280,900");
         browser = new ChromeDriver(options);
         wait = new WebDriverWait(browser, Duration.ofSeconds(10));
         browser.get(BASE);
@@ -82,7 +82,7 @@ public class WorkflowTest {
         browser.navigate().refresh();
         openCase(id);
         find("#add-event").click();
-        WebElement newRow = find("#events tbody tr:last-child");
+        WebElement newRow = find("#events tbody tr[data-record-id='']");
         newRow.findElement(By.cssSelector("[aria-label='Reported Term']")).sendKeys("Nausea");
         save();
         browser.navigate().refresh();
@@ -99,10 +99,11 @@ public class WorkflowTest {
     public void deleteEventKeepsSiblingById() throws Exception {
         JsonNode created = seed(40, "[{\"term\":\"Headache\",\"serious\":false},{\"term\":\"Nausea\",\"serious\":true}]");
         String id = created.path("case_id").asText();
+        int deletedId = created.path("events").get(0).path("record_id").asInt();
         int survivingId = created.path("events").get(1).path("record_id").asInt();
         browser.navigate().refresh();
         openCase(id);
-        find("#events tbody tr:first-child button").click();
+        find("#events tbody tr[data-record-id='" + deletedId + "'] button").click();
         save();
         browser.navigate().refresh();
         openCase(id);

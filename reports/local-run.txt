@@ -36,19 +36,19 @@ WARNING: java.lang.System::load has been called by org.sqlite.SQLiteJDBCLoader i
 WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
 WARNING: Restricted methods will be blocked in a future release unless native access is enabled
 
-Dec 16, 2026 11:06:43 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+Dec 16, 2026 11:58:36 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 158
-Dec 16, 2026 11:06:43 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+Dec 16, 2026 11:58:36 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
 WARNING: Unable to find version of CDP to use for 158.0.8127.109. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.35.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
-Dec 16, 2026 11:06:46 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+Dec 16, 2026 11:58:40 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 158
-Dec 16, 2026 11:06:46 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+Dec 16, 2026 11:58:40 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
 WARNING: Unable to find version of CDP to use for 158.0.8127.109. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.35.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
-Dec 16, 2026 11:06:49 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+Dec 16, 2026 11:58:43 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 158
-Dec 16, 2026 11:06:49 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+Dec 16, 2026 11:58:43 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
 WARNING: Unable to find version of CDP to use for 158.0.8127.109. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.35.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
-[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 11.82 s -- in TestSuite
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 15.49 s -- in TestSuite
 [INFO]
 [INFO] Results:
 [INFO]
@@ -57,6 +57,6 @@ WARNING: Unable to find version of CDP to use for 158.0.8127.109. You may need t
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  17.473 s
-[INFO] Finished at: 2026-12-16T23:06:51+05:30
+[INFO] Total time:  21.604 s
+[INFO] Finished at: 2026-12-16T23:58:45+05:30
 [INFO] ------------------------------------------------------------------------

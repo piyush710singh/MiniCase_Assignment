@@ -34,12 +34,12 @@
       "accuracy" : "1.000"
     },
     "events.serious" : {
-      "correct" : 17,
+      "correct" : 18,
       "wrong" : 0,
-      "missing" : 2,
+      "missing" : 1,
       "extra" : 0,
       "absent" : 0,
-      "accuracy" : "0.895"
+      "accuracy" : "0.947"
     },
     "events.onset_date" : {
       "correct" : 17,
@@ -51,12 +51,12 @@
     }
   },
   "pooled" : {
-    "correct" : 81,
+    "correct" : 82,
     "wrong" : 3,
-    "missing" : 2,
+    "missing" : 1,
     "extra" : 0,
     "absent" : 1,
-    "accuracy" : "0.942"
+    "accuracy" : "0.953"
   },
   "high_confidence_errors" : [ {
     "report" : "doc-05",
@@ -219,19 +219,6 @@
         },
         "events" : [ {
           "term" : {
-            "value" : "Nausea",
-            "confidence" : "High"
-          },
-          "serious" : {
-            "value" : false,
-            "confidence" : "High"
-          },
-          "onset_date" : {
-            "value" : "2026-01-28",
-            "confidence" : "High"
-          }
-        }, {
-          "term" : {
             "value" : "Dizziness",
             "confidence" : "High"
           },
@@ -241,6 +228,19 @@
           },
           "onset_date" : {
             "value" : "2026-01-29",
+            "confidence" : "High"
+          }
+        }, {
+          "term" : {
+            "value" : "Nausea",
+            "confidence" : "High"
+          },
+          "serious" : {
+            "value" : false,
+            "confidence" : "High"
+          },
+          "onset_date" : {
+            "value" : "2026-01-28",
             "confidence" : "High"
           }
         } ]
@@ -334,7 +334,7 @@
             "confidence" : "High"
           },
           "serious" : {
-            "value" : null,
+            "value" : true,
             "confidence" : "Low"
           },
           "onset_date" : {
@@ -391,12 +391,12 @@
         "accuracy" : "1.000"
       },
       "events.serious" : {
-        "correct" : 1,
+        "correct" : 2,
         "wrong" : 0,
-        "missing" : 1,
+        "missing" : 0,
         "extra" : 0,
         "absent" : 0,
-        "accuracy" : "0.500"
+        "accuracy" : "1.000"
       },
       "events.onset_date" : {
         "correct" : 2,
@@ -535,19 +535,6 @@
         },
         "events" : [ {
           "term" : {
-            "value" : "Fatigue",
-            "confidence" : "High"
-          },
-          "serious" : {
-            "value" : false,
-            "confidence" : "High"
-          },
-          "onset_date" : {
-            "value" : "2026-02-15",
-            "confidence" : "Low"
-          }
-        }, {
-          "term" : {
             "value" : "Hepatic enzyme increased",
             "confidence" : "High"
           },
@@ -558,6 +545,19 @@
           "onset_date" : {
             "value" : "2026-03-02",
             "confidence" : "High"
+          }
+        }, {
+          "term" : {
+            "value" : "Fatigue",
+            "confidence" : "High"
+          },
+          "serious" : {
+            "value" : false,
+            "confidence" : "High"
+          },
+          "onset_date" : {
+            "value" : "2026-02-15",
+            "confidence" : "Low"
           }
         } ]
       }
@@ -851,19 +851,6 @@
         },
         "events" : [ {
           "term" : {
-            "value" : "Dark urine",
-            "confidence" : "High"
-          },
-          "serious" : {
-            "value" : true,
-            "confidence" : "High"
-          },
-          "onset_date" : {
-            "value" : "2026-06-20",
-            "confidence" : "Low"
-          }
-        }, {
-          "term" : {
             "value" : "Muscle pain",
             "confidence" : "High"
           },
@@ -874,6 +861,19 @@
           "onset_date" : {
             "value" : "2026-05-06",
             "confidence" : "High"
+          }
+        }, {
+          "term" : {
+            "value" : "Dark urine",
+            "confidence" : "High"
+          },
+          "serious" : {
+            "value" : true,
+            "confidence" : "High"
+          },
+          "onset_date" : {
+            "value" : "2026-06-20",
+            "confidence" : "Low"
           }
         } ]
       }
@@ -962,19 +962,6 @@
         },
         "events" : [ {
           "term" : {
-            "value" : "Febrile convulsion",
-            "confidence" : "High"
-          },
-          "serious" : {
-            "value" : true,
-            "confidence" : "High"
-          },
-          "onset_date" : {
-            "value" : "2026-07-02",
-            "confidence" : "High"
-          }
-        }, {
-          "term" : {
             "value" : "High fever",
             "confidence" : "High"
           },
@@ -984,6 +971,19 @@
           },
           "onset_date" : {
             "value" : "2026-07-01",
+            "confidence" : "High"
+          }
+        }, {
+          "term" : {
+            "value" : "Febrile convulsion",
+            "confidence" : "High"
+          },
+          "serious" : {
+            "value" : true,
+            "confidence" : "High"
+          },
+          "onset_date" : {
+            "value" : "2026-07-02",
             "confidence" : "High"
           }
         } ]
@@ -1077,19 +1077,6 @@
         },
         "events" : [ {
           "term" : {
-            "value" : "Low blood pressure",
-            "confidence" : "High"
-          },
-          "serious" : {
-            "value" : true,
-            "confidence" : "High"
-          },
-          "onset_date" : {
-            "value" : "2026-03-02",
-            "confidence" : "High"
-          }
-        }, {
-          "term" : {
             "value" : "Rash (maculopapular) on arms & legs",
             "confidence" : "High"
           },
@@ -1112,6 +1099,19 @@
           },
           "onset_date" : {
             "value" : "2026-03-01",
+            "confidence" : "High"
+          }
+        }, {
+          "term" : {
+            "value" : "Low blood pressure",
+            "confidence" : "High"
+          },
+          "serious" : {
+            "value" : true,
+            "confidence" : "High"
+          },
+          "onset_date" : {
+            "value" : "2026-03-02",
             "confidence" : "High"
           }
         } ]

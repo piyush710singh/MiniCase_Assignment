@@ -108,19 +108,6 @@
         },
         "events" : [ {
           "term" : {
-            "value" : "Blurred vision",
-            "confidence" : "High"
-          },
-          "serious" : {
-            "value" : false,
-            "confidence" : "High"
-          },
-          "onset_date" : {
-            "value" : "2026-03-11",
-            "confidence" : "High"
-          }
-        }, {
-          "term" : {
             "value" : "Severe headache",
             "confidence" : "High"
           },
@@ -130,6 +117,19 @@
           },
           "onset_date" : {
             "value" : "2026-03-10",
+            "confidence" : "High"
+          }
+        }, {
+          "term" : {
+            "value" : "Blurred vision",
+            "confidence" : "High"
+          },
+          "serious" : {
+            "value" : false,
+            "confidence" : "High"
+          },
+          "onset_date" : {
+            "value" : "2026-03-11",
             "confidence" : "High"
           }
         } ]
@@ -740,19 +740,6 @@
         },
         "events" : [ {
           "term" : {
-            "value" : "Confusion",
-            "confidence" : "High"
-          },
-          "serious" : {
-            "value" : false,
-            "confidence" : "High"
-          },
-          "onset_date" : {
-            "value" : "2026-04-09",
-            "confidence" : "High"
-          }
-        }, {
-          "term" : {
             "value" : "Fall with hip fracture",
             "confidence" : "High"
           },
@@ -762,6 +749,19 @@
           },
           "onset_date" : {
             "value" : "2026-04-10",
+            "confidence" : "High"
+          }
+        }, {
+          "term" : {
+            "value" : "Confusion",
+            "confidence" : "High"
+          },
+          "serious" : {
+            "value" : false,
+            "confidence" : "High"
+          },
+          "onset_date" : {
+            "value" : "2026-04-09",
             "confidence" : "High"
           }
         } ]
@@ -962,19 +962,6 @@
         },
         "events" : [ {
           "term" : {
-            "value" : "High fever",
-            "confidence" : "High"
-          },
-          "serious" : {
-            "value" : false,
-            "confidence" : "High"
-          },
-          "onset_date" : {
-            "value" : "2026-07-01",
-            "confidence" : "High"
-          }
-        }, {
-          "term" : {
             "value" : "Febrile convulsion",
             "confidence" : "High"
           },
@@ -984,6 +971,19 @@
           },
           "onset_date" : {
             "value" : "2026-07-02",
+            "confidence" : "High"
+          }
+        }, {
+          "term" : {
+            "value" : "High fever",
+            "confidence" : "High"
+          },
+          "serious" : {
+            "value" : false,
+            "confidence" : "High"
+          },
+          "onset_date" : {
+            "value" : "2026-07-01",
             "confidence" : "High"
           }
         } ]
@@ -1090,19 +1090,6 @@
           }
         }, {
           "term" : {
-            "value" : "Rash (maculopapular) on arms & legs",
-            "confidence" : "High"
-          },
-          "serious" : {
-            "value" : false,
-            "confidence" : "High"
-          },
-          "onset_date" : {
-            "value" : "2026-03-01",
-            "confidence" : "High"
-          }
-        }, {
-          "term" : {
             "value" : "Low blood pressure",
             "confidence" : "High"
           },
@@ -1112,6 +1099,19 @@
           },
           "onset_date" : {
             "value" : "2026-03-02",
+            "confidence" : "High"
+          }
+        }, {
+          "term" : {
+            "value" : "Rash (maculopapular) on arms & legs",
+            "confidence" : "High"
+          },
+          "serious" : {
+            "value" : false,
+            "confidence" : "High"
+          },
+          "onset_date" : {
+            "value" : "2026-03-01",
             "confidence" : "High"
           }
         } ]
